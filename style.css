@@ -1,0 +1,38 @@
+/* my colors: purple silver black */
+
+* {
+    box-sizing: border-box;
+}
+
+.title {
+    color: silver;
+    font-family: 'Times New Roman', Times, serif;
+    font-size: large;
+}
+
+header {
+    text-align: center;
+    padding-bottom: 100px;
+    background-color: blueviolet;
+}
+
+.card {
+    display: inline-block;
+    vertical-align: top;
+    color: silver;
+}
+
+.contact {
+    text-align: center;
+    color: silver;
+}
+
+.emphasis {
+    color: purple;
+    font-weight: bold;
+}
+
+body {
+    background-color: black;
+    font-family:Georgia, 'Times New Roman', Times, serif
+}
