@@ -5,21 +5,30 @@
 }
 
 .title {
-    color: silver;
-    font-family: 'Times New Roman', Times, serif;
-    font-size: large;
+    width: 100%;
+    text-align: center;
+    color: gold;
 }
 
 header {
     text-align: center;
-    padding-bottom: 100px;
+    padding-bottom: 50px;
     background-color: purple;
 }
 
+#image{
+    display: block;
+    margin: 0 auto;
+}
+
 .card {
-    display: inline-block;
-    vertical-align: top;
-    background-color: purple;
+    background-color: goldenrod;
+    padding: 20px;
+    width: 600px;
+    margin: 0 auto;
+    margin-bottom: 30px;
+    border: 2px double orchid;
+    border-radius: 8px;
 }
 
 .contact {
@@ -28,12 +37,12 @@ header {
 }
 
 .emphasis {
-    color: darkgoldenrod;
+    color: purple;
     font-weight: bold;
 }
 
 body {
-    background-color: darkgoldenrod;
+    background-color: black;
     font-family:Georgia, 'Times New Roman', Times, serif
 }
 
@@ -45,7 +54,7 @@ body {
     }
 
 .nav-link{
-    background-color: #131010;
+    background-color: gold;
     color:#ffffff;
     width:70px;
     height:40px;
