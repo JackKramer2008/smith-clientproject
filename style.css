@@ -13,13 +13,13 @@
 header {
     text-align: center;
     padding-bottom: 100px;
-    background-color: blueviolet;
+    background-color: purple;
 }
 
 .card {
     display: inline-block;
     vertical-align: top;
-    color: silver;
+    background-color: purple;
 }
 
 .contact {
@@ -28,12 +28,12 @@ header {
 }
 
 .emphasis {
-    color: purple;
+    color: darkgoldenrod;
     font-weight: bold;
 }
 
 body {
-    background-color: black;
+    background-color: darkgoldenrod;
     font-family:Georgia, 'Times New Roman', Times, serif
 }
 
